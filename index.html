@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oscar Sitges de la Sotilla — Autonomous Mobility, Product &amp; Technical Program Leadership</title>
+  <meta name="description" content="Portfolio and CV of Oscar Sitges de la Sotilla: 10+ years leading autonomous mobility, EV launches, virtual engineering, and AI systems across MOIA / Volkswagen Group, Tesla, SEAT/CUPRA, and Rolls-Royce / DLR." />
+  <meta name="author" content="Oscar Sitges de la Sotilla" />
+  <meta property="og:title" content="Oscar Sitges de la Sotilla — Product &amp; Technical Program Leader" />
+  <meta property="og:description" content="Engineering mobility from virtual concept to autonomous road. MOIA / VW Group · Tesla · CUPRA · Rolls-Royce / DLR." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/portrait-hero.jpg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Editorial & Technical Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Instant theme hydration before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("os_theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- Top scroll progress hairline -->
+  <div class="scroll-progress no-print" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Subtle precision architectural grid background -->
+  <div class="ambient-backdrop no-print" aria-hidden="true"></div>
+
+  <!-- Floating Glass Header -->
+  <header class="site-header no-print" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Oscar Sitges Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" width="34" height="34">
+            <rect x="1" y="1" width="34" height="34" rx="9" stroke="currentColor" stroke-opacity="0.18" stroke-width="1.2"/>
+            <circle cx="13.5" cy="18" r="5.5" stroke="var(--accent-teal)" stroke-width="2"/>
+            <path d="M26 14C25 12.8 23.4 12.2 21.8 12.6C20.1 13 19.3 14.3 19.6 15.7C19.9 17.2 21.5 17.7 23.1 18.2C24.8 18.8 26.3 19.5 26.5 21.2C26.8 23 25.2 24.4 23 24.4C21.3 24.4 19.8 23.7 18.9 22.5" stroke="var(--accent-copper)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Oscar Sitges</strong>
+          <small class="mono">BER · BCN</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#projects" data-nav="projects" data-i18n="nav.projects">Projects</a>
+        <a href="#cv" data-nav="cv" data-i18n="nav.cv">CV &amp; Track Record</a>
+        <a href="#skills" data-nav="skills" data-i18n="nav.skills">Capabilities</a>
+        <a href="#about" data-nav="about" data-i18n="nav.about">Profile</a>
+        <a href="#contact" data-nav="contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme" title="Toggle Light / Dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer no-print" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#cv" data-i18n="nav.cv">CV &amp; Track Record</a>
+      <a href="#skills" data-i18n="nav.skills">Capabilities</a>
+      <a href="#about" data-i18n="nav.about">Profile</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="mobile-drawer-meta">
+      <a href="mailto:ositges@gmail.com" class="mono">ositges@gmail.com</a>
+      <a href="https://www.linkedin.com/in/oscarsitgessotilla/" target="_blank" rel="noopener noreferrer" class="mono">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- Print-only Clean CV Header -->
+  <div class="print-header only-print">
+    <h1>Oscar Sitges de la Sotilla</h1>
+    <p>Senior Product &amp; Technical Program Manager · Autonomous Mobility, EV &amp; AI Systems · Berlin · Barcelona</p>
+    <p>ositges@gmail.com · linkedin.com/in/oscarsitgessotilla</p>
+  </div>
+
+  <main id="main-content">
+    <!-- ==================== HERO ==================== -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="mono" data-i18n="hero.eyebrow">SENIOR PRODUCT &amp; TECHNICAL PROGRAM MANAGER · AUTONOMOUS MOBILITY &amp; AI</span>
+          </div>
+
+          <h1 class="hero-headline" data-i18n-html="hero.headline">
+            Engineering mobility from <em>virtual concept</em> to <em>autonomous road</em>.
+          </h1>
+
+          <p class="hero-lead" data-i18n-html="hero.lead">
+            I’m <strong>Oscar Sitges de la Sotilla</strong> — industrial engineer, product leader, and university lecturer with 10+ years taking flagship vehicles and AI systems from virtual validation to global serial production.
+          </p>
+
+          <div class="hero-actions no-print">
+            <a href="#projects" class="btn btn-primary magnetic">
+              <span data-i18n="hero.ctaProjects">Explore Portfolio</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#cv" class="btn btn-secondary">
+              <span data-i18n="hero.ctaCv">Interactive CV</span>
+            </a>
+            <div class="hero-quick-links">
+              <a href="mailto:ositges@gmail.com" class="icon-btn" aria-label="Email Oscar Sitges" title="ositges@gmail.com">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/oscarsitgessotilla/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn Profile" title="LinkedIn">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-pillars" id="hero-pillars"></div>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay: 0.1s">
+          <div class="portrait-card" id="hero-portrait-card">
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner tr" aria-hidden="true"></span>
+            <span class="corner bl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
+            <div class="portrait-media">
+              <img src="assets/images/portrait-hero.jpg" alt="Oscar Sitges de la Sotilla — Executive Portrait" width="480" height="600" fetchpriority="high" />
+            </div>
+            <div class="portrait-telemetry">
+              <div class="telemetry-item">
+                <span class="mono telemetry-k" data-i18n="hero.badgeRoleLabel">CURRENTLY</span>
+                <strong data-i18n="hero.badgeRoleVal">MOIA · VW Group</strong>
+                <span class="telemetry-sub" data-i18n="hero.badgeRoleSub">Self-Driving Systems</span>
+              </div>
+              <div class="telemetry-divider" aria-hidden="true"></div>
+              <div class="telemetry-item">
+                <span class="mono telemetry-k" data-i18n="hero.badgeLocLabel">BASE &amp; REACH</span>
+                <strong>Berlin · Barcelona</strong>
+                <span class="telemetry-sub">EU · US · EMEA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Institutional Trust Marquee -->
+      <div class="trust-strip no-print" aria-label="Organizations and Universities">
+        <div class="container trust-label-row">
+          <span class="mono trust-label" data-i18n="hero.trustLabel">DELIVERED WITH</span>
+          <span class="trust-rule" aria-hidden="true"></span>
+        </div>
+        <div class="marquee-viewport">
+          <div class="marquee-track" id="marquee-track"></div>
+        </div>
+      </div>
+
+      <!-- Executive Impact Metrics -->
+      <div class="container">
+        <div class="metrics-strip reveal" id="metrics-strip"></div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS & INTERNATIONAL PRESS ==================== -->
+    <section id="projects" class="section-block section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-meta-row">
+            <span class="section-num mono">01</span>
+            <span class="section-kicker mono" data-i18n="projects.kicker">SELECTED PORTFOLIO</span>
+          </div>
+          <h2 class="section-title" data-i18n-html="projects.title">Flagship programs &amp; <em>global launches</em></h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle"></p>
+        </div>
+
+        <div class="filter-bar no-print reveal" id="project-filters" role="tablist" aria-label="Filter projects"></div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE CV ==================== -->
+    <section id="cv" class="section-block">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <div class="section-meta-row">
+              <span class="section-num mono">02</span>
+              <span class="section-kicker mono" data-i18n="cv.kicker">CURRICULUM VITAE</span>
+            </div>
+            <h2 class="section-title" data-i18n-html="cv.title">Career timeline &amp; <em>academic track</em></h2>
+          </div>
+
+          <button type="button" class="btn btn-secondary btn-print no-print" id="print-cv-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"/>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+              <rect x="6" y="14" width="12" height="8"/>
+            </svg>
+            <span data-i18n="cv.printBtn">Print / Save CV</span>
+          </button>
+        </div>
+
+        <div class="cv-tabs no-print reveal" role="tablist" aria-label="Curriculum Vitae sections">
+          <button type="button" class="cv-tab is-active" role="tab" aria-selected="true" data-cv-tab="experience" data-i18n="cv.tabExperience">Experience</button>
+          <button type="button" class="cv-tab" role="tab" aria-selected="false" data-cv-tab="education" data-i18n="cv.tabEducation">Education &amp; Teaching</button>
+          <button type="button" class="cv-tab" role="tab" aria-selected="false" data-cv-tab="credentials" data-i18n="cv.tabCredentials">Certifications &amp; Research</button>
+        </div>
+
+        <!-- Tab 1: Experience -->
+        <div class="cv-panel is-active" id="cv-panel-experience" role="tabpanel">
+          <div class="timeline" id="experience-timeline"></div>
+        </div>
+
+        <!-- Tab 2: Education & Teaching -->
+        <div class="cv-panel" id="cv-panel-education" role="tabpanel">
+          <div class="edu-split">
+            <div>
+              <h3 class="cv-subhead mono" data-i18n="cv.eduTitle">Academic Degrees</h3>
+              <div class="edu-stack" id="education-degrees"></div>
+            </div>
+            <div>
+              <h3 class="cv-subhead mono" data-i18n="cv.teachingTitle">University Lecturing</h3>
+              <div class="edu-stack" id="education-teaching"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Certifications & Research -->
+        <div class="cv-panel" id="cv-panel-credentials" role="tabpanel">
+          <div class="credentials-grid" id="credentials-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CAPABILITIES & SKILLS ==================== -->
+    <section id="skills" class="section-block section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-meta-row">
+            <span class="section-num mono">03</span>
+            <span class="section-kicker mono" data-i18n="skills.kicker">CAPABILITIES</span>
+          </div>
+          <h2 class="section-title" data-i18n-html="skills.title">Systems thinking, <em>hands-on execution</em></h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle"></p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+
+        <div class="languages-bar reveal">
+          <span class="mono languages-kicker" data-i18n="skills.languagesKicker">WORKING LANGUAGES</span>
+          <div class="languages-list" id="languages-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & PHILOSOPHY ==================== -->
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-meta-row">
+            <span class="section-num mono">04</span>
+            <span class="section-kicker mono" data-i18n="about.kicker">PROFILE &amp; PHILOSOPHY</span>
+          </div>
+          <h2 class="section-title" data-i18n-html="about.title">Built on curiosity, <em>clarity, and craft</em></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo-col reveal">
+            <figure class="about-portrait">
+              <img src="assets/images/portrait-about.jpg" alt="Oscar Sitges de la Sotilla — Engineer, Product Leader and Lecturer" width="375" height="512" loading="lazy" />
+              <figcaption class="mono" data-i18n="about.photoCaption">Engineer · Product Leader · Lecturer</figcaption>
+            </figure>
+
+            <div class="interests-box">
+              <span class="mono interests-label" data-i18n="about.interestsLabel">BEYOND ENGINEERING</span>
+              <div class="interests-tags" id="interests-tags"></div>
+            </div>
+          </div>
+
+          <div class="about-copy-col reveal" style="--delay: 0.1s">
+            <div class="editorial-prose" id="about-prose"></div>
+            <div class="principles-grid" id="principles-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="section-block contact-section no-print">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="section-meta-row">
+            <span class="section-num mono">05</span>
+            <span class="section-kicker mono" data-i18n="contact.kicker">CONTACT</span>
+          </div>
+
+          <h2 class="contact-title" data-i18n-html="contact.title">Let’s build what <em>moves next</em>.</h2>
+          <p class="contact-desc" data-i18n="contact.desc"></p>
+
+          <div class="contact-channels">
+            <div class="channel-card">
+              <span class="mono channel-label" data-i18n="contact.emailLabel">DIRECT EMAIL</span>
+              <a href="mailto:ositges@gmail.com" class="channel-value">ositges@gmail.com</a>
+              <div class="channel-actions">
+                <a href="mailto:ositges@gmail.com" class="btn btn-primary magnetic">
+                  <span data-i18n="contact.sendEmail">Write an Email</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <button type="button" class="btn btn-ghost" id="copy-email-btn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span data-i18n="contact.copyEmail">Copy address</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="channel-card channel-card-copper">
+              <span class="mono channel-label" data-i18n="contact.linkedinLabel">PROFESSIONAL NETWORK</span>
+              <a href="https://www.linkedin.com/in/oscarsitgessotilla/" target="_blank" rel="noopener noreferrer" class="channel-value">linkedin.com/in/<wbr>oscarsitgessotilla</a>
+              <div class="channel-actions">
+                <a href="https://www.linkedin.com/in/oscarsitgessotilla/" target="_blank" rel="noopener noreferrer" class="btn btn-copper magnetic">
+                  <span data-i18n="contact.openLinkedin">Connect on LinkedIn</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <span class="mono footer-copy" data-i18n="footer.copyright">© 2026 Oscar Sitges de la Sotilla · Berlin &amp; Barcelona</span>
+      <a href="#top" class="mono back-top" data-i18n="footer.backTop">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY & PRESS MODAL -->
+  <div class="modal-backdrop no-print" id="project-modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div class="modal-header-meta">
+          <span class="mono modal-org" id="modal-org"></span>
+          <span class="modal-dot" aria-hidden="true">·</span>
+          <span class="mono modal-period" id="modal-period"></span>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-scroll" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast no-print" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
