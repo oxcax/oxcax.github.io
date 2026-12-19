@@ -28,7 +28,7 @@ window.PORTFOLIO_DATA = {
     en: {
       metaTitle: "Oscar Sitges de la Sotilla — Autonomous Mobility, Product & Technical Program Leadership",
       metaDescription:
-        "Portfolio and CV of Oscar Sitges de la Sotilla: 10+ years leading autonomous mobility, EV launches, virtual engineering, and AI systems across MOIA / Volkswagen Group, Tesla, SEAT/CUPRA, and Rolls-Royce / DLR.",
+        "Portfolio and CV of Oscar Sitges de la Sotilla: 10+ years leading autonomous mobility, EV launches, digital engineering, and AI systems across MOIA / Volkswagen Group, Tesla, SEAT/CUPRA, and Rolls-Royce / DLR.",
       a11y: { skip: "Skip to content" },
       nav: {
         projects: "Projects",
@@ -39,8 +39,8 @@ window.PORTFOLIO_DATA = {
       },
       hero: {
         eyebrow: "SENIOR PRODUCT & TECHNICAL PROGRAM MANAGER · AUTONOMOUS MOBILITY & AI",
-        headline: "Engineering mobility from <em>virtual concept</em> to <em>autonomous road</em>.",
-        lead: "I’m <strong>Oscar Sitges de la Sotilla</strong> — industrial engineer, product leader, and university lecturer with 10+ years taking flagship vehicles and AI systems from virtual validation to global serial production.",
+        headline: "Engineering mobility from <em>digital concept</em> to <em>autonomous road</em>.",
+        lead: "I’m <strong>Oscar Sitges de la Sotilla</strong> — industrial engineer, product leader, and university lecturer with 10+ years taking flagship vehicles and AI systems from digital validation to global serial production.",
         ctaProjects: "Explore Portfolio",
         ctaCv: "Interactive CV",
         badgeRoleLabel: "CURRENTLY",
@@ -69,7 +69,7 @@ window.PORTFOLIO_DATA = {
           { id: "all", label: "All Programs" },
           { id: "autonomous", label: "Autonomous & AI" },
           { id: "ev", label: "EV Launches & NPI" },
-          { id: "virtual", label: "Virtual Engineering" },
+          { id: "digital", label: "Digital Engineering" },
           { id: "aerospace", label: "Aerospace & Research" },
         ],
         mediaBadge: "press & videos",
@@ -104,7 +104,7 @@ window.PORTFOLIO_DATA = {
         kicker: "CAPABILITIES",
         title: "Systems thinking, <em>hands-on execution</em>",
         subtitle:
-          "A multidisciplinary profile uniting executive program governance and serial-production discipline with virtual simulation and modern agentic AI.",
+          "A multidisciplinary profile uniting executive program governance and serial-production discipline with digital simulation and modern agentic AI.",
         languagesKicker: "WORKING LANGUAGES",
         languages: [
           { name: "English", level: "C1 · Daily Working Language & MSc Lecturing" },
@@ -120,7 +120,7 @@ window.PORTFOLIO_DATA = {
         interestsLabel: "BEYOND ENGINEERING",
         interests: ["Autonomous Mobility", "Physical AI & Robotics", "Aerospace", "Entrepreneurship", "Cinema & Arts", "Philosophy", "Anthropology", "Travel"],
         paragraphs: [
-          "My career bridges both sides of industrial technology: validating products virtually before physical parts exist, and taking them all the way through serial ramp-up and live commercial deployment.",
+          "My career bridges both sides of industrial technology: validating products digitally before physical parts exist, and taking them all the way through serial ramp-up and live commercial deployment.",
           "I began in aerospace CFD research with Rolls-Royce and the German Aerospace Center (DLR), then validated Volkswagen's pioneering MEB electric architecture (ID.3 & ID.7) with digital twins and VR/AR in Wolfsburg. At SEAT & CUPRA in Barcelona I directed 15+ vehicle launch programs — protecting the CUPRA Born launch through the global semiconductor crisis — before joining Tesla Gigafactory Berlin to lead Model Y introductions and ramp Model Y Long Range RWD past 500 vehicles per week.",
           "Today at MOIA (Volkswagen Group), I own the integrated Self-Driving Systems roadmap toward Level 4 commercial mobility with Uber, BVG, Beep, and Mobileye — while building internal agentic AI tools and lecturing at IU and UPC BarcelonaTech.",
         ],
@@ -162,7 +162,7 @@ window.PORTFOLIO_DATA = {
     es: {
       metaTitle: "Oscar Sitges de la Sotilla — Movilidad Autónoma, Producto y Dirección de Programas",
       metaDescription:
-        "Portfolio y CV de Oscar Sitges de la Sotilla: más de 10 años liderando movilidad autónoma, lanzamientos de vehículos eléctricos, ingeniería virtual e IA en MOIA / Grupo Volkswagen, Tesla, SEAT/CUPRA y Rolls-Royce / DLR.",
+        "Portfolio y CV de Oscar Sitges de la Sotilla: más de 10 años liderando movilidad autónoma, lanzamientos de vehículos eléctricos, ingeniería digital e IA en MOIA / Grupo Volkswagen, Tesla, SEAT/CUPRA y Rolls-Royce / DLR.",
       a11y: { skip: "Ir al contenido" },
       nav: {
         projects: "Proyectos",
@@ -173,8 +173,8 @@ window.PORTFOLIO_DATA = {
       },
       hero: {
         eyebrow: "SENIOR PRODUCT & TECHNICAL PROGRAM MANAGER · MOVILIDAD AUTÓNOMA E IA",
-        headline: "Ingeniería de movilidad del <em>concepto virtual</em> a la <em>conducción autónoma</em>.",
-        lead: "Soy <strong>Oscar Sitges de la Sotilla</strong> — ingeniero industrial, líder de producto y profesor universitario con más de 10 años llevando vehículos insignia y sistemas de IA desde la validación virtual hasta la producción global en serie.",
+        headline: "Ingeniería de movilidad del <em>concepto digital</em> a la <em>conducción autónoma</em>.",
+        lead: "Soy <strong>Oscar Sitges de la Sotilla</strong> — ingeniero industrial, líder de producto y profesor universitario con más de 10 años llevando vehículos insignia y sistemas de IA desde la validación digital hasta la producción global en serie.",
         ctaProjects: "Explorar Portfolio",
         ctaCv: "CV Interactivo",
         badgeRoleLabel: "ACTUALMENTE",
@@ -203,7 +203,7 @@ window.PORTFOLIO_DATA = {
           { id: "all", label: "Todos" },
           { id: "autonomous", label: "Autónomo e IA" },
           { id: "ev", label: "Lanzamientos VE" },
-          { id: "virtual", label: "Ingeniería Virtual" },
+          { id: "digital", label: "Ingeniería Digital" },
           { id: "aerospace", label: "Aeroespacial e I+D" },
         ],
         mediaBadge: "prensa y vídeos",
@@ -238,7 +238,7 @@ window.PORTFOLIO_DATA = {
         kicker: "CAPACIDADES",
         title: "Pensamiento sistémico, <em>ejecución práctica</em>",
         subtitle:
-          "Un perfil multidisciplinar que une gobierno ejecutivo de programas y disciplina de lanzamiento industrial con simulación virtual e inteligencia artificial agéntica.",
+          "Un perfil multidisciplinar que une gobierno ejecutivo de programas y disciplina de lanzamiento industrial con simulación digital e inteligencia artificial agéntica.",
         languagesKicker: "IDIOMAS DE TRABAJO",
         languages: [
           { name: "Español", level: "Nativo" },
@@ -254,7 +254,7 @@ window.PORTFOLIO_DATA = {
         interestsLabel: "MÁS ALLÁ DE LA INGENIERÍA",
         interests: ["Movilidad Autónoma", "Physical AI y Robótica", "Aeroespacial", "Emprendimiento", "Cine y Arte", "Filosofía", "Antropología", "Viajes"],
         paragraphs: [
-          "Mi trayectoria conecta ambos lados de la tecnología industrial: validar productos virtualmente antes de que existan piezas físicas y llevarlos hasta el escalado en serie y el despliegue comercial real.",
+          "Mi trayectoria conecta ambos lados de la tecnología industrial: validar productos digitalmente antes de que existan piezas físicas y llevarlos hasta el escalado en serie y el despliegue comercial real.",
           "Comencé en investigación CFD aeroespacial con Rolls-Royce y el Centro Aeroespacial Alemán (DLR), y después validé en Wolfsburgo la plataforma eléctrica MEB de Volkswagen (ID.3 e ID.7) con gemelos digitales y VR/AR. En SEAT y CUPRA en Barcelona dirigí más de 15 programas de lanzamiento — evitando retrasos del CUPRA Born en plena crisis mundial de semiconductores — antes de incorporarme a Tesla Gigafactory Berlín para liderar lanzamientos del Model Y y escalar el Model Y Long Range RWD por encima de 500 vehículos semanales.",
           "Hoy en MOIA (Grupo Volkswagen) dirijo el roadmap integrado de Sistemas de Conducción Autónoma Nivel 4 junto a Uber, BVG, Beep y Mobileye, mientras construyo herramientas internas con IA agéntica e imparto clases en IU y la UPC BarcelonaTech.",
         ],
@@ -296,7 +296,7 @@ window.PORTFOLIO_DATA = {
     de: {
       metaTitle: "Oscar Sitges de la Sotilla — Autonome Mobilität, Produkt- & Programmführung",
       metaDescription:
-        "Portfolio und Lebenslauf von Oscar Sitges de la Sotilla: Über 10 Jahre Führungserfahrung in autonomer Mobilität, E-Fahrzeug-Anläufen, virtuellem Engineering und KI-Systemen bei MOIA / Volkswagen Konzern, Tesla, SEAT/CUPRA und Rolls-Royce / DLR.",
+        "Portfolio und Lebenslauf von Oscar Sitges de la Sotilla: Über 10 Jahre Führungserfahrung in autonomer Mobilität, E-Fahrzeug-Anläufen, digitalem Engineering und KI-Systemen bei MOIA / Volkswagen Konzern, Tesla, SEAT/CUPRA und Rolls-Royce / DLR.",
       a11y: { skip: "Zum Inhalt springen" },
       nav: {
         projects: "Projekte",
@@ -307,7 +307,7 @@ window.PORTFOLIO_DATA = {
       },
       hero: {
         eyebrow: "SENIOR PRODUCT & TECHNICAL PROGRAM MANAGER · AUTONOME MOBILITÄT & KI",
-        headline: "Mobilität gestalten — vom <em>virtuellen Konzept</em> bis zur <em>autonomen Serie</em>.",
+        headline: "Mobilität gestalten — vom <em>digitalen Konzept</em> bis zur <em>autonomen Serie</em>.",
         lead: "Ich bin <strong>Oscar Sitges de la Sotilla</strong> — Wirtschafts- und Maschinenbauingenieur, Produktverantwortlicher und Hochschuldozent mit über 10 Jahren Erfahrung in der Überführung komplexer Fahrzeuge und KI-Systeme in die globale Serie.",
         ctaProjects: "Portfolio entdecken",
         ctaCv: "Interaktiver CV",
@@ -337,7 +337,7 @@ window.PORTFOLIO_DATA = {
           { id: "all", label: "Alle Programme" },
           { id: "autonomous", label: "Autonom & KI" },
           { id: "ev", label: "EV-Anläufe & NPI" },
-          { id: "virtual", label: "Virtuelles Engineering" },
+          { id: "digital", label: "Digitales Engineering" },
           { id: "aerospace", label: "Luftfahrt & Forschung" },
         ],
         mediaBadge: "Presse & Videos",
@@ -388,7 +388,7 @@ window.PORTFOLIO_DATA = {
         interestsLabel: "ÜBER DAS ENGINEERING HINAUS",
         interests: ["Autonome Mobilität", "Physical AI & Robotik", "Luft- & Raumfahrt", "Unternehmertum", "Kino & Kunst", "Philosophie", "Anthropologie", "Reisen"],
         paragraphs: [
-          "Meine Laufbahn verbindet beide Seiten industrieller Produktentwicklung: virtuelle Absicherung bevor physische Teile existieren, und die konsequente Überführung in Großserie und kommerziellen Betrieb.",
+          "Meine Laufbahn verbindet beide Seiten industrieller Produktentwicklung: digitale Absicherung bevor physische Teile existieren, und die konsequente Überführung in Großserie und kommerziellen Betrieb.",
           "Gestartet bin ich in der Luftfahrt-CFD-Forschung bei Rolls-Royce und dem Deutschen Zentrum für Luft- und Raumfahrt (DLR). Danach sicherte ich in Wolfsburg Volkswagens MEB-Elektroplattform (ID.3 & ID.7) mit Digital Twins und VR/AR ab. Bei SEAT & CUPRA in Barcelona leitete ich über 15 Anlaufprogramme — inklusive der termingerechten Markteinführung des CUPRA Born mitten in der Halbleiterkrise — und skalierte anschließend in der Tesla Gigafactory Berlin das Model Y Long Range RWD auf über 500 Fahrzeuge pro Woche.",
           "Heute verantworte ich bei MOIA (Volkswagen Konzern) die integrierte Roadmap für autonome Level-4-Systeme mit Uber, BVG, Beep und Mobileye, entwickle interne agentische KI-Werkzeuge und lehre an der IU sowie der UPC BarcelonaTech.",
         ],
@@ -753,15 +753,15 @@ window.PORTFOLIO_DATA = {
     {
       id: "vw-meb-digital-twin",
       number: "04",
-      category: "virtual",
+      category: "digital",
       image: "assets/images/project-vw-digital-twin.jpg",
       org: "Volkswagen AG · Wolfsburg",
       period: { en: "07.2015 – 08.2019", es: "07.2015 – 08.2019", de: "07.2015 – 08.2019" },
       location: { en: "Wolfsburg, Germany", es: "Wolfsburgo, Alemania", de: "Wolfsburg, Deutschland" },
       title: {
-        en: "Volkswagen MEB Platform — Virtual Try-Out & VR/AR Digital Twins",
-        es: "Plataforma Volkswagen MEB — Virtual Try-Out y Gemelos Digitales",
-        de: "Volkswagen MEB-Plattform — Virtual Try-Out & VR/AR Digital Twins",
+        en: "Volkswagen MEB Platform — Digital Try-Out & VR/AR Digital Twins",
+        es: "Plataforma Volkswagen MEB — Digital Try-Out y Gemelos Digitales",
+        de: "Volkswagen MEB-Plattform — Digital Try-Out & VR/AR Digital Twins",
       },
       role: {
         en: "Vehicle Packaging Engineer, R&D (Vorseriencenter)",
@@ -775,7 +775,7 @@ window.PORTFOLIO_DATA = {
       },
       summary: {
         en: "Simulation-driven packaging validation, digital twins, and VR/AR assembly verification for Volkswagen's pioneering MEB electric architecture (VW ID.3 & ID.7).",
-        es: "Validación virtual basada en simulación, gemelos digitales y verificación VR/AR para la pionera arquitectura eléctrica MEB de Volkswagen (VW ID.3 e ID.7).",
+        es: "Validación digital basada en simulación, gemelos digitales y verificación VR/AR para la pionera arquitectura eléctrica MEB de Volkswagen (VW ID.3 e ID.7).",
         de: "Simulationsgestützte Bauraumabsicherung, Digital Twins und VR/AR-Verifikation für Volkswagens wegweisende MEB-Elektroplattform (VW ID.3 & ID.7).",
       },
       kpis: [
@@ -786,7 +786,7 @@ window.PORTFOLIO_DATA = {
       challenge: {
         en: "Developing Europe's first high-volume dedicated electric skateboard platform (MEB) required resolving thousands of spatial packaging, tolerance, and assembly conflicts digitally long before Body-in-White tooling was committed.",
         es: "Desarrollar la primera plataforma eléctrica dedicada a gran escala de Europa (MEB) requería resolver miles de interferencias espaciales, tolerancias y retos de montaje en entorno digital antes de congelar utillajes de carrocería.",
-        de: "Die Entwicklung von Europas erster dedizierter Großserien-Elektroplattform (MEB) erforderte die virtuelle Lösung tausender Bauraum-, Toleranz- und Montagekonflikte vor Werkzeugfreigabe im Karosseriebau.",
+        de: "Die Entwicklung von Europas erster dedizierter Großserien-Elektroplattform (MEB) erforderte die digitale Lösung tausender Bauraum-, Toleranz- und Montagekonflikte vor Werkzeugfreigabe im Karosseriebau.",
       },
       execution: {
         en: "Orchestrated Digital Mock-Up (DMU), DFM verification, dynamic simulation, and PLM documentation for MEB31 PV1 (VW ID.3), MEB31 PV7 (VW ID.7), prototypes, and concept cars. Built an automated task-tracking & KPI app and pioneered a VR/AR validation workflow to prevent late Body-in-White modifications. Preceded by Start-up Europe Trainee rotations on Audi A1, VW T-Roc, Golf 7 PA, and SEAT Ateca.",
@@ -796,7 +796,7 @@ window.PORTFOLIO_DATA = {
       outcomes: {
         en: [
           "Validated vehicle packaging and design-for-manufacturing readiness for Volkswagen's flagship MEB platform (ID.3 & ID.7).",
-          "Deployed an immersive VR/AR virtual try-out solution reducing late Body-in-White factory modifications.",
+          "Deployed an immersive VR/AR digital try-out solution reducing late Body-in-White factory modifications.",
           "Automated issue tracking and KPI dashboard reporting across pre-series engineering reviews.",
         ],
         es: [
@@ -1069,9 +1069,9 @@ window.PORTFOLIO_DATA = {
       location: { en: "Wolfsburg, Germany", es: "Wolfsburgo, Alemania", de: "Wolfsburg, Deutschland" },
       period: { en: "07.2015 – 08.2019", es: "07.2015 – 08.2019", de: "07.2015 – 08.2019" },
       role: {
-        en: "Vehicle Packaging Engineer, R&D Virtual Try-Out · Start-up Europe Trainee",
-        es: "Ingeniero de Packaging de Vehículo, I+D Virtual Try-Out · Graduate Trainee",
-        de: "Fahrzeug-Packaging-Ingenieur, F&E Virtual Try-Out · Start-up Europe Trainee",
+        en: "Vehicle Packaging Engineer, R&D Digital Try-Out · Start-up Europe Trainee",
+        es: "Ingeniero de Packaging de Vehículo, I+D Digital Try-Out · Graduate Trainee",
+        de: "Fahrzeug-Packaging-Ingenieur, F&E Digital Try-Out · Start-up Europe Trainee",
       },
       highlights: {
         en: [
@@ -1367,9 +1367,9 @@ window.PORTFOLIO_DATA = {
       code: "03",
       accent: "teal",
       title: {
-        en: "Virtual Engineering & Simulation",
-        es: "Ingeniería Virtual y Simulación",
-        de: "Virtuelles Engineering & Simulation",
+        en: "Digital Engineering & Simulation",
+        es: "Ingeniería Digital y Simulación",
+        de: "Digitales Engineering & Simulation",
       },
       description: {
         en: "Validating physical products digitally before tooling commitment — from CFD aerodynamics to full-vehicle digital twins.",
@@ -1381,7 +1381,7 @@ window.PORTFOLIO_DATA = {
           "Computational Fluid Dynamics (CFD)",
           "Computer-Aided Engineering & Design (CAE / CAD)",
           "CATIA V5 & Digital Mock-Up (DMU)",
-          "Digital Twins & Virtual Try-Out",
+          "Digital Twins & Digital Try-Out",
           "VR / AR Assembly & Ergonomics Validation",
           "Design for Manufacturing (DFM)",
           "Siemens Teamcenter PLM",
@@ -1391,7 +1391,7 @@ window.PORTFOLIO_DATA = {
           "Dinámica de Fluidos Computacional (CFD)",
           "Ingeniería y Diseño Asistido (CAE / CAD)",
           "CATIA V5 y Digital Mock-Up (DMU)",
-          "Gemelos Digitales y Virtual Try-Out",
+          "Gemelos Digitales y Digital Try-Out",
           "Validación de Montaje con VR / AR",
           "Design for Manufacturing (DFM)",
           "Siemens Teamcenter PLM",
@@ -1401,7 +1401,7 @@ window.PORTFOLIO_DATA = {
           "Strömungssimulation (CFD)",
           "Computer-Aided Engineering & Design (CAE / CAD)",
           "CATIA V5 & Digital Mock-Up (DMU)",
-          "Digital Twins & Virtual Try-Out",
+          "Digital Twins & Digital Try-Out",
           "VR / AR Montage-Absicherung",
           "Design for Manufacturing (DFM)",
           "Siemens Teamcenter PLM",

@@ -1,6 +1,6 @@
 # Oscar Sitges de la Sotilla — Professional Portfolio & Trilingual CV
 
-A modern, minimalist, editorial portfolio and interactive CV for **Oscar Sitges de la Sotilla** — Senior Product & Technical Program Leader in Autonomous Mobility, Electric Vehicles, Virtual Engineering, and Applied AI.
+A modern, minimalist, editorial portfolio and interactive CV for **Oscar Sitges de la Sotilla** — Senior Product & Technical Program Leader in Autonomous Mobility, Electric Vehicles, Digital Engineering, and Applied AI.
 
 ## Highlights
 
