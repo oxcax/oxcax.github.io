@@ -90,6 +90,13 @@ window.PORTFOLIO_DATA = {
           paperTag: "Research Paper",
         },
       },
+      aiLab: {
+        kicker: "AI BUILDER LAB · INDEPENDENT PRODUCTS",
+        title: "Hands-on <em>agentic AI</em> &amp; data products",
+        subtitle:
+          "Alongside executive mobility programs, I design and ship full-stack software, data pipelines, and multi-agent AI workflows end to end — turning real-world ideas into working products.",
+        visitLive: "Visit bcnartlink.com",
+      },
       cv: {
         kicker: "CURRICULUM VITAE",
         title: "Career timeline & <em>academic track</em>",
@@ -224,6 +231,13 @@ window.PORTFOLIO_DATA = {
           paperTag: "Publicación Científica",
         },
       },
+      aiLab: {
+        kicker: "AI BUILDER LAB · PRODUCTOS PROPIOS",
+        title: "Productos construidos con <em>IA agéntica</em> y datos",
+        subtitle:
+          "En paralelo a los programas industriales de movilidad, diseño y lanzo software full-stack, pipelines de datos y sistemas multi-agente de extremo a extremo para resolver problemas reales.",
+        visitLive: "Visitar bcnartlink.com",
+      },
       cv: {
         kicker: "CURRICULUM VITAE",
         title: "Trayectoria profesional y <em>carrera académica</em>",
@@ -357,6 +371,13 @@ window.PORTFOLIO_DATA = {
           pressTag: "Internationale Presse",
           paperTag: "Fachpublikation",
         },
+      },
+      aiLab: {
+        kicker: "AI BUILDER LAB · EIGENE PRODUKTE",
+        title: "Hands-on <em>agentische KI</em>- &amp; Datenprodukte",
+        subtitle:
+          "Parallel zu industriellen Mobilitätsprogrammen entwerfe und entwickle ich Full-Stack-Anwendungen, Daten-Pipelines und Multi-Agenten-Workflows von der Idee bis zum produktiven Einsatz.",
+        visitLive: "bcnartlink.com öffnen",
       },
       cv: {
         kicker: "LEBENSLAUF",
@@ -976,6 +997,152 @@ window.PORTFOLIO_DATA = {
           url: "https://www.dlr.de/en/lv",
         },
       ],
+    },
+  ],
+
+  aiLabProjects: [
+    {
+      id: "bcnartlink",
+      featured: true,
+      liveUrl: "https://www.bcnartlink.com",
+      domain: {
+        en: "Multi-Agent E-Commerce · Barcelona",
+        es: "E-Commerce Multi-Agente · Barcelona",
+        de: "Multi-Agenten E-Commerce · Barcelona",
+      },
+      status: {
+        en: "Live · Private Repo",
+        es: "Online · Repo Privado",
+        de: "Live · Privates Repo",
+      },
+      title: {
+        en: "bcnArtLink — Contemporary Art Platform & 10-Agent AI Organization",
+        es: "bcnArtLink — Plataforma de Arte Contemporáneo y Equipo de 10 Agentes IA",
+        de: "bcnArtLink — Plattform für zeitgenössische Kunst & 10-Agenten-KI-Team",
+      },
+      description: {
+        en: "End-to-end modernization of a Barcelona contemporary art gallery and online store built with Astro 7, Stripe Checkout, and Cloudflare Workers in three languages (ES/CA/EN) — operated by a custom 10-agent Claude Code organization (Director + 9 specialists across Product, UX/UI, Curating, SEO, E-Commerce, Dev, Marketing & QA Reviewer with shared persistent memory).",
+        es: "Modernización integral de una galería y tienda online de arte contemporáneo en Barcelona con Astro 7, Stripe Checkout y Cloudflare Workers en tres idiomas (ES/CA/EN), gestionada por un equipo propio de 10 agentes en Claude Code (Director + 9 especialistas en Producto, UX/UI, Curaduría, SEO, E-Commerce, Desarrollo, Marketing y Revisor QA con memoria compartida).",
+        de: "Komplette Modernisierung einer Galerie und eines Online-Shops für zeitgenössische Kunst in Barcelona mit Astro 7, Stripe Checkout und Cloudflare Workers in drei Sprachen (ES/CA/EN) — gesteuert von einer 10-Agenten-Organisation in Claude Code (Director + 9 Spezialisten für Produkt, UX/UI, Kuration, SEO, E-Commerce, Entwicklung, Marketing & QA).",
+      },
+      highlights: {
+        en: [
+          "10-agent Claude Code operating model with shared decision log & QA gate",
+          "Stripe Checkout per artwork + webhook fulfillment & inventory sync",
+          "Static edge delivery on Cloudflare Workers + automated 301 SEO migration",
+        ],
+        es: [
+          "Modelo operativo de 10 agentes Claude Code con memoria de decisiones y QA",
+          "Stripe Checkout por obra + webhooks de venta y sincronización automática",
+          "Despliegue estático en Cloudflare Workers + migración SEO con redirecciones 301",
+        ],
+        de: [
+          "10-Agenten-Betriebsmodell in Claude Code mit geteiltem Entscheidungs-Log & QA",
+          "Stripe Checkout pro Kunstwerk inkl. Webhook-Fulfillment & Bestandssync",
+          "Edge-Auslieferung auf Cloudflare Workers + automatisierte 301-SEO-Migration",
+        ],
+      },
+      tags: ["Astro 7", "TypeScript", "Stripe", "Cloudflare Workers", "Claude Code Agents", "ES · CA · EN"],
+    },
+    {
+      id: "idealista-market-intelligence",
+      featured: false,
+      domain: {
+        en: "Data Engineering & Market Analytics",
+        es: "Ingeniería de Datos y Analítica",
+        de: "Data Engineering & Marktanalyse",
+      },
+      status: {
+        en: "Private Build",
+        es: "Proyecto Privado",
+        de: "Privates Projekt",
+      },
+      title: {
+        en: "Real-Estate Market Intelligence (Idealista Scraper & Dashboard)",
+        es: "Inteligencia del Mercado Inmobiliario (Scraping Idealista y Dashboard)",
+        de: "Immobilienmarkt-Intelligence (Idealista-Scraper & Dashboard)",
+      },
+      description: {
+        en: "Automated data-scraping pipeline and interactive analytics dashboard tracking real-estate market evolution, price-per-sqm dynamics, neighborhood supply shifts, and historical valuation trends.",
+        es: "Pipeline automatizado de web scraping y dashboard interactivo para analizar la evolución del mercado inmobiliario, precios por m², oferta por zonas y tendencias históricas de valoración.",
+        de: "Automatisierte Scraping-Pipeline und interaktives Analyse-Dashboard zur Auswertung von Immobilienpreisen pro m², Angebotsdynamik nach Stadtteilen und historischen Markttrends.",
+      },
+      tags: ["Python", "Web Scraping", "ETL Pipeline", "Time-Series", "KPI Dashboard"],
+    },
+    {
+      id: "wealth-tracker",
+      featured: false,
+      domain: {
+        en: "FinTech & Personal Analytics",
+        es: "FinTech y Analítica Personal",
+        de: "FinTech & Finanzanalyse",
+      },
+      status: {
+        en: "Private Build",
+        es: "Proyecto Privado",
+        de: "Privates Projekt",
+      },
+      title: {
+        en: "Net-Worth & Multi-Asset Wealth Tracking App",
+        es: "App de Tracking de Patrimonio Multi-Activo",
+        de: "Multi-Asset-Vermögenstracking-App",
+      },
+      description: {
+        en: "Personal finance application consolidating multi-asset holdings, net-worth progression, allocation breakdowns, and clean historical performance metrics into a single decision-ready view.",
+        es: "Aplicación financiera para consolidar activos, evolución patrimonial, distribución de cartera y métricas históricas de rendimiento en una única vista clara orientada a decisiones.",
+        de: "Finanzanwendung zur Konsolidierung von Multi-Asset-Portfolios, Vermögensentwicklung, Allokationskennzahlen und historischer Performance in einer übersichtlichen Oberfläche.",
+      },
+      tags: ["Agentic AI", "Financial Modeling", "Full-Stack", "Data Visualization"],
+    },
+    {
+      id: "property-management-app",
+      featured: false,
+      domain: {
+        en: "PropTech & Operations",
+        es: "PropTech y Operaciones",
+        de: "PropTech & Verwaltung",
+      },
+      status: {
+        en: "Private Build",
+        es: "Proyecto Privado",
+        de: "Privates Projekt",
+      },
+      title: {
+        en: "Real-Estate & Property Management Workspace",
+        es: "App de Gestión Integral de Inmuebles",
+        de: "App für Immobilien- & Objektverwaltung",
+      },
+      description: {
+        en: "Purpose-built operations workspace centralizing rental contracts, cash-flow & yield tracking, expenses, maintenance milestones, and property documentation.",
+        es: "Espacio operativo diseñado a medida para centralizar contratos de alquiler, seguimiento de cash-flow y rentabilidad, gastos, incidencias de mantenimiento y documentación de inmuebles.",
+        de: "Maßgeschneiderter Workspace zur zentralen Steuerung von Mietverträgen, Cashflow- und Rendite-Tracking, Instandhaltung und Objektdokumentation.",
+      },
+      tags: ["PropTech", "Cash-Flow KPIs", "Workflow Automation", "AI Prototyping"],
+    },
+    {
+      id: "gym-notebook-app",
+      featured: false,
+      domain: {
+        en: "Mobile Product & UX",
+        es: "Producto Móvil y UX",
+        de: "Mobile Produkt & UX",
+      },
+      status: {
+        en: "Private Build",
+        es: "Proyecto Privado",
+        de: "Privates Projekt",
+      },
+      title: {
+        en: "Intelligent Gym Training Notebook",
+        es: "App Cuaderno Inteligente de Gimnasio",
+        de: "Intelligentes Trainings-Logbuch (Gym App)",
+      },
+      description: {
+        en: "Frictionless mobile workout log engineered for fast in-session tracking, progressive-overload history, volume progression, and AI-assisted training insights.",
+        es: "Cuaderno de entrenamiento móvil sin fricción pensado para registro rápido durante la sesión, historial de sobrecarga progresiva, evolución de volumen e insights asistidos por IA.",
+        de: "Schlankes mobiles Trainings-Logbuch für schnelles Tracking im Studio, Progressive-Overload-Historie, Volumenentwicklung und KI-gestützte Trainingsauswertungen.",
+      },
+      tags: ["Mobile UX", "Progressive Overload", "AI Prototyping", "Full-Stack"],
     },
   ],
 

@@ -32,6 +32,7 @@
     metricsStrip: document.getElementById("metrics-strip"),
     projectFilters: document.getElementById("project-filters"),
     projectsGrid: document.getElementById("projects-grid"),
+    aiLabGrid: document.getElementById("ai-lab-grid"),
     cvTabs: document.querySelectorAll(".cv-tab"),
     cvPanels: {
       experience: document.getElementById("cv-panel-experience"),
@@ -418,10 +419,63 @@
       .join("");
   }
 
+  function renderAiLab() {
+    if (!els.aiLabGrid || !DATA.aiLabProjects) return;
+    const labCopy = DATA.i18n[state.lang].aiLab;
+
+    els.aiLabGrid.innerHTML = DATA.aiLabProjects.map((item) => {
+      const statusClass = item.liveUrl ? "lab-status lab-status-live mono" : "lab-status mono";
+      const statusHtml = `<span class="${statusClass}"><span class="lab-status-dot" aria-hidden="true"></span>${esc(loc(item.status))}</span>`;
+      const tagsHtml = `<div class="tag-row">${item.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>`;
+
+      if (item.featured) {
+        return `
+        <article class="lab-card lab-card-featured">
+          <div class="lab-card-main">
+            <div class="lab-card-top">
+              <span class="mono lab-domain">${esc(loc(item.domain))}</span>
+              ${statusHtml}
+            </div>
+            <h4>${esc(loc(item.title))}</h4>
+            <p>${esc(loc(item.description))}</p>
+            ${tagsHtml}
+          </div>
+          <div class="lab-featured-aside">
+            <ul class="lab-highlight-list">
+              ${loc(item.highlights)
+                .map((h) => `<li><span>${esc(h)}</span></li>`)
+                .join("")}
+            </ul>
+            ${
+              item.liveUrl
+                ? `<a class="lab-live-link" href="${esc(item.liveUrl)}" target="_blank" rel="noopener noreferrer">
+                    <span>${esc(labCopy.visitLive)}</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>`
+                : ""
+            }
+          </div>
+        </article>`;
+      }
+
+      return `
+      <article class="lab-card">
+        <div class="lab-card-top">
+          <span class="mono lab-domain">${esc(loc(item.domain))}</span>
+          ${statusHtml}
+        </div>
+        <h4>${esc(loc(item.title))}</h4>
+        <p>${esc(loc(item.description))}</p>
+        ${tagsHtml}
+      </article>`;
+    }).join("");
+  }
+
   function renderDynamicSections() {
     renderHeroAndMetrics();
     renderProjectFilters();
     renderProjects();
+    renderAiLab();
     renderCV();
     renderSkills();
     renderAbout();

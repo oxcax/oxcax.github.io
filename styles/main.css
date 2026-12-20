@@ -1148,6 +1148,232 @@ button {
 }
 
 /* ==========================================================================
+   AI BUILDER LAB · INDEPENDENT SIDE PRODUCTS
+   ========================================================================== */
+.ai-lab-section {
+  margin-top: clamp(56px, 7vw, 88px);
+  padding-top: clamp(44px, 5.5vw, 64px);
+  border-top: 1px solid var(--border);
+}
+
+.ai-lab-header {
+  margin-bottom: 30px;
+}
+
+.ai-lab-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.ai-lab-kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: var(--accent-teal);
+  white-space: nowrap;
+}
+
+.ai-lab-rule {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.ai-lab-title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.5vw, 2.05rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.ai-lab-title em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent-copper);
+  font-size: 1.1em;
+}
+
+.ai-lab-subtitle {
+  margin: 0;
+  max-width: 68ch;
+  font-size: 0.96rem;
+  color: var(--ink-secondary);
+}
+
+.ai-lab-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.lab-card {
+  padding: 24px 26px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.28s var(--ease-out), border-color 0.25s ease, box-shadow 0.28s var(--ease-out);
+}
+
+.lab-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-teal-border);
+  box-shadow: var(--shadow-md);
+}
+
+.lab-card-featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.65fr);
+  gap: 28px;
+  align-items: center;
+  border-color: var(--accent-copper-border);
+  background:
+    radial-gradient(circle at 96% 8%, var(--accent-copper-soft), transparent 42%),
+    var(--bg-card);
+}
+
+.lab-card-featured:hover {
+  border-color: var(--accent-copper);
+}
+
+.lab-card-main {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lab-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.lab-domain {
+  font-size: 0.71rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-copper);
+  font-weight: 500;
+}
+
+.lab-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.69rem;
+  color: var(--ink-muted);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+}
+
+.lab-status-live {
+  color: var(--accent-teal);
+  background: var(--accent-teal-soft);
+  border-color: var(--accent-teal-border);
+}
+
+.lab-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.lab-card h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.lab-card-featured h4 {
+  font-size: 1.35rem;
+}
+
+.lab-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.62;
+  color: var(--ink-secondary);
+}
+
+.lab-featured-aside {
+  padding: 20px 22px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lab-highlight-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+}
+
+.lab-highlight-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.lab-highlight-list li::before {
+  content: "▸";
+  color: var(--accent-copper);
+  font-size: 0.78rem;
+  flex-shrink: 0;
+}
+
+.lab-live-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.84rem;
+  font-weight: 600;
+  background: var(--accent-teal);
+  color: #ffffff;
+  transition: transform 0.22s var(--ease-out), filter 0.22s ease;
+}
+
+[data-theme="dark"] .lab-live-link {
+  color: #061414;
+}
+
+.lab-live-link:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.lab-card .tag-row {
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+/* ==========================================================================
    INTERACTIVE CV TABS, TIMELINE, EDUCATION & CREDENTIALS
    ========================================================================== */
 .cv-tabs {
@@ -2165,6 +2391,8 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .projects-grid,
+  .ai-lab-grid,
+  .lab-card-featured,
   .skills-grid,
   .edu-split,
   .credentials-grid,
@@ -2273,7 +2501,8 @@ button {
   .edu-card,
   .cred-card,
   .skill-pillar,
-  .project-card {
+  .project-card,
+  .lab-card {
     break-inside: avoid;
     box-shadow: none !important;
     border: 1px solid #d5d9de !important;
