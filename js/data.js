@@ -964,15 +964,15 @@ window.PORTFOLIO_DATA = {
       media: [
         {
           type: "paper",
-          outlet: "CEAS 5th Air & Space Conference (Delft, 2015)",
-          title: "Book of Abstracts — CFD Analysis of a Blowing Pylon System for the APIAN Propeller",
-          url: "https://aerospace-europe.eu/media/books/BoA_CEAS-2015.pdf",
+          outlet: "CEAS · 5th Air & Space Conference (Delft, 2015)",
+          title: "Council of European Aerospace Societies (CEAS) — Conference & Publications",
+          url: "https://ceas.org/",
         },
         {
           type: "paper",
-          outlet: "DLR Electronic Library (ELib)",
-          title: "German Aerospace Center (DLR) — APIAN Propulsion & Pylon Interaction Archive",
-          url: "https://elib.dlr.de",
+          outlet: "German Aerospace Center (DLR)",
+          title: "DLR — Aeronautics & Air Transportation Research (LV)",
+          url: "https://www.dlr.de/en/lv",
         },
       ],
     },
@@ -1258,7 +1258,7 @@ window.PORTFOLIO_DATA = {
         de: "CFD Analysis of a Blowing Pylon System for the APIAN Propeller in Pusher Configuration",
       },
       issuer: "CEAS 5th Air & Space Conference (Delft) · Rolls-Royce & DLR",
-      url: "https://aerospace-europe.eu/media/books/BoA_CEAS-2015.pdf",
+      url: "https://ceas.org/",
     },
     {
       year: "2012–2015",

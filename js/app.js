@@ -357,7 +357,7 @@
           <span class="cred-issuer">${esc(c.issuer)}</span>
           ${
             c.url
-              ? `<a class="cred-link" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">CEAS 2015 PDF ↗</a>`
+              ? `<a class="cred-link" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">CEAS · ceas.org ↗</a>`
               : ""
           }
         </article>`
