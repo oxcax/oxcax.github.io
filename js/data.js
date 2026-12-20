@@ -50,8 +50,8 @@ window.PORTFOLIO_DATA = {
         trustLabel: "DELIVERED ACROSS INDUSTRY & ACADEMIA",
         pillars: [
           { code: "01", label: "Level 4 Autonomous Mobility & Partner Roadmaps" },
-          { code: "02", label: "High-Volume EV Launches & Gigafactory NPI" },
-          { code: "03", label: "Digital Twins, CFD Simulation & Agentic AI" },
+          { code: "02", label: "High-Volume EV Launches & New Product Introduction (NPI)" },
+          { code: "03", label: "Agentic AI, Digital Twins, and Simulation" },
         ],
       },
       metrics: [
@@ -184,8 +184,8 @@ window.PORTFOLIO_DATA = {
         trustLabel: "EXPERIENCIA EN INDUSTRIA Y UNIVERSIDAD",
         pillars: [
           { code: "01", label: "Movilidad Autónoma Nivel 4 y Roadmaps con Partners" },
-          { code: "02", label: "Lanzamientos VE a Gran Escala y NPI en Gigafactory" },
-          { code: "03", label: "Gemelos Digitales, Simulación CFD e IA Agéntica" },
+          { code: "02", label: "Lanzamientos VE a Gran Escala e Introducción de Nuevos Productos (NPI)" },
+          { code: "03", label: "IA Agéntica, Gemelos Digitales y Simulación" },
         ],
       },
       metrics: [
@@ -318,8 +318,8 @@ window.PORTFOLIO_DATA = {
         trustLabel: "ERFAHRUNG IN INDUSTRIE & HOCHSCHULE",
         pillars: [
           { code: "01", label: "Autonome Level-4-Mobilität & Partner-Roadmaps" },
-          { code: "02", label: "Großserien-EV-Anläufe & Gigafactory NPI" },
-          { code: "03", label: "Digital Twins, CFD-Simulation & Agentische KI" },
+          { code: "02", label: "Großserien-EV-Anläufe & New Product Introduction (NPI)" },
+          { code: "03", label: "Agentische KI, Digital Twins und Simulation" },
         ],
       },
       metrics: [
