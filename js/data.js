@@ -434,6 +434,7 @@ window.PORTFOLIO_DATA = {
       number: "01",
       category: "autonomous",
       image: "assets/images/project-moia-av.jpg",
+      imagePosition: "center 75%",
       org: "MOIA · Volkswagen Group",
       period: { en: "06.2024 – Present", es: "06.2024 – Actualidad", de: "06.2024 – Heute" },
       location: { en: "Berlin · Germany & US", es: "Berlín · Alemania y EE. UU.", de: "Berlin · Deutschland & USA" },

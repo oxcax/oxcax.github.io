@@ -235,7 +235,7 @@
         return `
         <article class="project-card">
           <div class="project-visual" data-open-project="${esc(p.id)}">
-            <img src="${esc(p.image)}" alt="${esc(loc(p.title))}" width="1600" height="900" loading="lazy" />
+            <img src="${esc(p.image)}" alt="${esc(loc(p.title))}" width="1600" height="900" loading="lazy"${p.imagePosition ? ` style="object-position: ${esc(p.imagePosition)}"` : ""} />
             <div class="project-visual-badges">
               <span class="badge-num mono">${esc(p.number)}</span>
               ${
@@ -506,7 +506,7 @@
         : "";
 
     els.modalBody.innerHTML = `
-      <img class="modal-hero-img" src="${esc(project.image)}" alt="${esc(loc(project.title))}" width="1600" height="900" />
+      <img class="modal-hero-img" src="${esc(project.image)}" alt="${esc(loc(project.title))}" width="1600" height="900"${project.imagePosition ? ` style="object-position: ${esc(project.imagePosition)}"` : ""} />
       <h3 class="modal-title" id="modal-title">${esc(loc(project.title))}</h3>
 
       <div class="modal-meta-grid">
