@@ -625,6 +625,7 @@ window.PORTFOLIO_DATA = {
       number: "03",
       category: "ev",
       image: "assets/images/project-cupra-born.jpg",
+      imagePosition: "center 62%",
       org: "SEAT & CUPRA · Barcelona",
       period: { en: "09.2019 – 08.2022", es: "09.2019 – 08.2022", de: "09.2019 – 08.2022" },
       location: { en: "Barcelona (Martorell), Spain", es: "Barcelona (Martorell), España", de: "Barcelona (Martorell), Spanien" },
