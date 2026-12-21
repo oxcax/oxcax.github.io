@@ -95,7 +95,7 @@ window.PORTFOLIO_DATA = {
         title: "Hands-on <em>agentic AI</em> &amp; data products",
         subtitle:
           "Alongside executive mobility programs, I design and ship full-stack software, data pipelines, and multi-agent AI workflows end to end — turning real-world ideas into working products.",
-        visitLive: "Visit bcnartlink.com",
+        visitLive: "Visit bcnArtLink",
       },
       cv: {
         kicker: "CURRICULUM VITAE",
@@ -236,7 +236,7 @@ window.PORTFOLIO_DATA = {
         title: "Productos construidos con <em>IA agéntica</em> y datos",
         subtitle:
           "En paralelo a los programas industriales de movilidad, diseño y lanzo software full-stack, pipelines de datos y sistemas multi-agente de extremo a extremo para resolver problemas reales.",
-        visitLive: "Visitar bcnartlink.com",
+        visitLive: "Ver nueva bcnArtLink",
       },
       cv: {
         kicker: "CURRICULUM VITAE",
@@ -377,7 +377,7 @@ window.PORTFOLIO_DATA = {
         title: "Hands-on <em>agentische KI</em>- &amp; Datenprodukte",
         subtitle:
           "Parallel zu industriellen Mobilitätsprogrammen entwerfe und entwickle ich Full-Stack-Anwendungen, Daten-Pipelines und Multi-Agenten-Workflows von der Idee bis zum produktiven Einsatz.",
-        visitLive: "bcnartlink.com öffnen",
+        visitLive: "bcnArtLink ansehen",
       },
       cv: {
         kicker: "LEBENSLAUF",
@@ -1004,7 +1004,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "bcnartlink",
       featured: true,
-      liveUrl: "https://www.bcnartlink.com",
+      liveUrl: "https://bcnartlink-web.bcnartlink.workers.dev/",
       domain: {
         en: "Multi-Agent E-Commerce · Barcelona",
         es: "E-Commerce Multi-Agente · Barcelona",
